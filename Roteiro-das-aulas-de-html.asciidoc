@@ -1,7 +1,9 @@
-Welcome to the Aprendendo-HTML wiki!
+<h1>Welcome to the Aprendendo-HTML wiki!</h1>
 
 06-10-2020
-Instalação do Sublime Text
+
+Instalação do Sublime Text: Windows
+
 Análise de estrutura de paginas web
 
 <html
