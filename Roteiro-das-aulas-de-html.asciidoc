@@ -1,0 +1,24 @@
+Welcome to the Aprendendo-HTML wiki!
+
+06-10-2020
+Instalação do Sublime Text
+Análise de estrutura de paginas web
+
+<html
+<head>
+<title></title>
+<meta - acentuação grafica
+</head>
+<body></body>
+
+Aprendendo a montar cabeçalho <h1></h1> - <h6></h6>
+
+Parágrafo <p></p> / <br>
+
+Formatação de Textos
+<strong> negrito <b>
+<em> italico <i>
+(u)underline<u>
+<strike> risco no meio da palavra
+
+Listas ordenadas e não ordenadas
